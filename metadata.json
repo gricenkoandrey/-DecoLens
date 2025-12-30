@@ -1,0 +1,7 @@
+{
+  "name": "AR Interior Decorator",
+  "description": "Visualize your room in different interior styles using AI-powered augmented reality visuals.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
